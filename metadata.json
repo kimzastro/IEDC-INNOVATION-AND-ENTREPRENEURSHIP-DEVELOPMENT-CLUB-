@@ -1,0 +1,6 @@
+{
+  "name": "EngNotes",
+  "description": "Offline-ready engineering notes, PYQs, and syllabus, organized by branch and semester with search and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
